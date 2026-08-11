@@ -1,0 +1,14 @@
+# 密钥与环境配置
+.env
+
+# 内部笔记（不提交）
+reamed.md
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# 本地备份
+backup/
